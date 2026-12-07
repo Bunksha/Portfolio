@@ -564,3 +564,10 @@ footer .footer-mark { font-family: var(--serif); font-style: italic; color: var(
   .page { padding-top: 0; min-height: auto; }
   .page .container > * { animation: none; }
 }
+
+/* Screenshot rows inside project card drawers */
+.drawer-shots { display: flex; gap: 1.25rem; flex-wrap: wrap; }
+.drawer-shots figure { margin: 0; max-width: 300px; }
+.drawer-shots img { width: 100%; height: auto; display: block; border: 1px solid var(--border); border-radius: 4px; }
+.drawer-shots figcaption { font-size: 0.8rem; color: var(--muted); line-height: 1.55; margin-top: 0.6rem; }
+@media (max-width: 680px) { .drawer-shots figure { max-width: 100%; } }
