@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#F7F5F0">
   <title>Projects — Michael Bunker</title>
-  <meta name="description" content="Michael Bunker's personal projects — a dual-GPU local AI workstation, a style guide checker, and a wrist-mounted cyberdeck. Built on my own time, separate from my work at Zebra Technologies.">
+  <meta name="description" content="Michael Bunker's personal projects — an on-device AI assistant, a dual-GPU local AI workstation, a style guide checker, and a wrist-mounted cyberdeck. Built on my own time, separate from my work at Zebra Technologies.">
   <meta property="og:title" content="Michael Bunker — Personal Projects">
-  <meta property="og:description" content="Side projects and personal builds: local AI hardware, documentation tooling, and a wrist-mounted cyberdeck.">
+  <meta property="og:description" content="Side projects and personal builds: an on-device AI assistant, local AI hardware, documentation tooling, and a wrist-mounted cyberdeck.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://michaelbunker.net/projects.html">
   <meta property="og:image" content="https://michaelbunker.net/michaelbunker.jpg">
@@ -17,7 +17,7 @@
   <meta property="og:image:alt" content="Portrait of Michael Bunker">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Michael Bunker — Personal Projects">
-  <meta name="twitter:description" content="Side projects and personal builds: local AI hardware, documentation tooling, and a wrist-mounted cyberdeck.">
+  <meta name="twitter:description" content="Side projects and personal builds: an on-device AI assistant, local AI hardware, documentation tooling, and a wrist-mounted cyberdeck.">
   <meta name="twitter:image" content="https://michaelbunker.net/michaelbunker.jpg">
   <meta name="twitter:image:alt" content="Portrait of Michael Bunker">
   <link rel="canonical" href="https://michaelbunker.net/projects.html">
@@ -51,6 +51,44 @@
       </div>
 
       <div class="work-grid">
+        <div class="work-card featured" tabindex="0" role="button" aria-expanded="false" aria-label="On-Device AI Assistant">
+          <div class="work-card-header">
+            <div>
+              <p class="type">Local AI &mdash; Android App</p>
+              <h3>On-Device AI Assistant</h3>
+              <p>An AI assistant that runs entirely on the phone. The app carries a 4B-parameter language model inside it, so it answers in airplane mode &mdash; no account, no cloud &mdash; and my home PC only steps in as an optional boost for heavy work like coding. Mail, calendar, and weather are handled by deterministic code on the device instead of trusting the model to improvise, and anything that would send or change data waits for my approval first.</p>
+              <div class="meta">
+                <span>Personal Project &middot; In Progress</span>
+                <span class="meta-toggle">View Screenshots <span class="arrow">&darr;</span></span>
+              </div>
+            </div>
+          </div>
+          <div class="work-card-drawer">
+            <div class="work-card-drawer-inner">
+              <div>
+                <p class="drawer-label">Screenshots</p>
+                <div class="drawer-shots">
+                  <figure>
+                    <img src="assistant-ondevice.jpg" alt="Assistant app chat: a question answered by the on-device model, with a note that the PC did not answer so the on-device model replied instead" loading="lazy">
+                    <figcaption>The PC didn&rsquo;t answer, so the phone&rsquo;s own model replied &mdash; and the app says so on the reply.</figcaption>
+                  </figure>
+                  <figure>
+                    <img src="assistant-agent.jpg" alt="Assistant app chat showing a step-by-step plan for building a small GUI app" loading="lazy">
+                    <figcaption>Heavier work: the assistant walks through building a small app, step by step.</figcaption>
+                  </figure>
+                </div>
+              </div>
+              <div>
+                <p class="drawer-label">Under the Hood</p>
+                <p><strong>Model:</strong> Qwen3-4B (Q4_0) on llama.cpp, embedded in the app &mdash; about 8 tokens per second on a Galaxy S20.</p>
+                <p><strong>Routing:</strong> Everyday questions stay on the phone. Coding and build requests escalate to the PC when it&rsquo;s reachable &mdash; and if the PC doesn&rsquo;t answer, the phone handles it and says so.</p>
+                <p><strong>Tools:</strong> Code-first. The app runs each tool itself and hands the model the result; Gmail connects inside the app with OAuth.</p>
+                <p><strong>Approvals:</strong> Anything that sends or changes data needs an explicit tap, with the exact draft shown first.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
         <div class="work-card">
           <div class="work-card-header">
             <div>
